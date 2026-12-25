@@ -1,0 +1,117 @@
+{
+  "document_title": "Sample document title",
+  "document_subtitle": "Sample subtitle",
+  "document_no": "MTH-DEMO-SAMPLE-STD-001",
+  "revision": "A",
+  "issue_date": "15 January 2027",
+  "prepared_for": "Sample Client Co.",
+  "client_reference": "RFQ-0001",
+  "prepared_by": "Sample Engineer",
+  "checked_by": "Sample Checker",
+  "status": "Draft for internal review",
+  "purpose": "Sample purpose",
+  "scope_statement": "Sample scope statement",
+  "principles": "Sample principles",
+  "requirements": "Sample requirements",
+  "pdca_plan": "Sample pdca plan",
+  "pdca_do": "Sample pdca do",
+  "pdca_check": "Sample pdca check",
+  "pdca_act": "Sample pdca act",
+  "project_name": "Sample Project",
+  "references": [
+    {
+      "document": "Sample document 1",
+      "use": "Sample use 1"
+    },
+    {
+      "document": "Sample document 2",
+      "use": "Sample use 2"
+    },
+    {
+      "document": "Sample document 3",
+      "use": "Sample use 3"
+    }
+  ],
+  "terms": [
+    {
+      "term": "Sample term 1",
+      "definition": "Sample definition 1"
+    },
+    {
+      "term": "Sample term 2",
+      "definition": "Sample definition 2"
+    },
+    {
+      "term": "Sample term 3",
+      "definition": "Sample definition 3"
+    }
+  ],
+  "roles": [
+    {
+      "role": "Sample role 1",
+      "responsibility": "Sample responsibility 1"
+    },
+    {
+      "role": "Sample role 2",
+      "responsibility": "Sample responsibility 2"
+    },
+    {
+      "role": "Sample role 3",
+      "responsibility": "Sample responsibility 3"
+    }
+  ],
+  "records": [
+    {
+      "record": "Sample record 1",
+      "owner": "Sample owner 1",
+      "retention": "Sample retention 1"
+    },
+    {
+      "record": "Sample record 2",
+      "owner": "Sample owner 2",
+      "retention": "Sample retention 2"
+    },
+    {
+      "record": "Sample record 3",
+      "owner": "Sample owner 3",
+      "retention": "Sample retention 3"
+    }
+  ],
+  "measures": [
+    {
+      "measure": "Sample measure 1",
+      "definition": "Sample definition 1",
+      "target": "Sample target 1"
+    },
+    {
+      "measure": "Sample measure 2",
+      "definition": "Sample definition 2",
+      "target": "Sample target 2"
+    },
+    {
+      "measure": "Sample measure 3",
+      "definition": "Sample definition 3",
+      "target": "Sample target 3"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": "1",
+      "date": "Sample date 1",
+      "description": "Sample description 1",
+      "approved_by": "Sample approved by 1"
+    },
+    {
+      "rev": "2",
+      "date": "Sample date 2",
+      "description": "Sample description 2",
+      "approved_by": "Sample approved by 2"
+    },
+    {
+      "rev": "3",
+      "date": "Sample date 3",
+      "description": "Sample description 3",
+      "approved_by": "Sample approved by 3"
+    }
+  ]
+}

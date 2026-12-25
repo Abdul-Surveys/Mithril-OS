@@ -1,0 +1,793 @@
+{
+  "tag_syntax": {
+    "text": "{{name}}",
+    "table_row_loop": "{{#rows}}...{{/rows}} inside one table row",
+    "image": "{{%signature_ceo}}",
+    "guidance": "Paragraphs in the 'Guidance' style are removed when the document is made"
+  },
+  "word": [
+    {
+      "code": "BRD",
+      "name": "Board report",
+      "deliverable_id": null,
+      "used_by": "portfolio",
+      "file": "word/MTH-TPL-BRD_Board_Report.docx",
+      "client_facing": false,
+      "layout": "cover",
+      "has_signature_tag": true,
+      "fields": [
+        "document_title",
+        "document_subtitle",
+        "document_no",
+        "revision",
+        "issue_date",
+        "prepared_for",
+        "client_reference",
+        "prepared_by",
+        "checked_by",
+        "status",
+        "summary",
+        "capacity_text",
+        "currency",
+        "quality_text",
+        "project_name"
+      ],
+      "images": [
+        "signature_ceo"
+      ],
+      "loops": {
+        "decisions": [
+          "no",
+          "decision",
+          "recommendation",
+          "due"
+        ],
+        "projects": [
+          "code",
+          "name",
+          "lead",
+          "stage",
+          "health",
+          "finish"
+        ],
+        "exceptions": [
+          "project",
+          "problem",
+          "action",
+          "date"
+        ],
+        "risks": [
+          "id",
+          "risk",
+          "rating",
+          "response"
+        ],
+        "commercial": [
+          "project",
+          "value",
+          "invoiced",
+          "received"
+        ]
+      },
+      "route": "controlled"
+    },
+    {
+      "code": "CHK",
+      "name": "Issue checklist (Gate 4)",
+      "deliverable_id": null,
+      "used_by": "study",
+      "file": "word/MTH-TPL-CHK_Issue_Checklist.docx",
+      "client_facing": false,
+      "layout": "short",
+      "has_signature_tag": false,
+      "fields": [
+        "checked_document_no",
+        "checked_revision",
+        "c1_result",
+        "c1_note",
+        "c2_result",
+        "c2_note",
+        "c3_result",
+        "c3_note",
+        "c4_result",
+        "c4_note",
+        "c5_result",
+        "c5_note",
+        "c6_result",
+        "c6_note",
+        "c7_result",
+        "c7_note",
+        "c8_result",
+        "c8_note",
+        "c9_result",
+        "c9_note",
+        "c10_result",
+        "c10_note",
+        "c11_result",
+        "c11_note",
+        "c12_result",
+        "c12_note",
+        "c13_result",
+        "c13_note",
+        "c14_result",
+        "c14_note",
+        "c15_result",
+        "c15_note",
+        "checked_by",
+        "check_date",
+        "document_no",
+        "revision",
+        "project_name"
+      ],
+      "images": [],
+      "loops": {},
+      "route": "internal"
+    },
+    {
+      "code": "CHR",
+      "name": "Project charter",
+      "deliverable_id": null,
+      "used_by": "all",
+      "file": "word/MTH-TPL-CHR_Project_Charter.docx",
+      "client_facing": false,
+      "layout": "cover",
+      "has_signature_tag": true,
+      "fields": [
+        "document_title",
+        "document_subtitle",
+        "document_no",
+        "revision",
+        "issue_date",
+        "prepared_for",
+        "client_reference",
+        "prepared_by",
+        "checked_by",
+        "status",
+        "project_code",
+        "client_name",
+        "business_unit",
+        "project_type",
+        "project_lead",
+        "start_date",
+        "target_finish",
+        "hours_budget",
+        "contract_value",
+        "purpose",
+        "in_scope",
+        "out_of_scope",
+        "project_name"
+      ],
+      "images": [
+        "signature_ceo"
+      ],
+      "loops": {
+        "success_measures": [
+          "measure",
+          "target",
+          "method"
+        ],
+        "deliverables": [
+          "id",
+          "name",
+          "owner",
+          "due"
+        ],
+        "team": [
+          "name",
+          "role",
+          "hours"
+        ],
+        "data_requests": [
+          "id",
+          "item",
+          "owner",
+          "due"
+        ],
+        "risks": [
+          "id",
+          "risk",
+          "rating",
+          "response"
+        ],
+        "gates": [
+          "code",
+          "criteria",
+          "approver",
+          "date"
+        ]
+      },
+      "route": "controlled"
+    },
+    {
+      "code": "COR",
+      "name": "Close-out report",
+      "deliverable_id": null,
+      "used_by": "all",
+      "file": "word/MTH-TPL-COR_Close_Out_Report.docx",
+      "client_facing": false,
+      "layout": "cover",
+      "has_signature_tag": true,
+      "fields": [
+        "document_title",
+        "document_subtitle",
+        "document_no",
+        "revision",
+        "issue_date",
+        "prepared_for",
+        "client_reference",
+        "prepared_by",
+        "checked_by",
+        "status",
+        "summary",
+        "client_feedback",
+        "follow_on_text",
+        "library_items",
+        "project_name"
+      ],
+      "images": [
+        "signature_ceo"
+      ],
+      "loops": {
+        "performance": [
+          "measure",
+          "plan",
+          "actual",
+          "difference"
+        ],
+        "lessons": [
+          "event",
+          "lesson",
+          "change"
+        ],
+        "corrective_actions": [
+          "id",
+          "finding",
+          "action",
+          "owner",
+          "due"
+        ],
+        "predictions": [
+          "prediction",
+          "value",
+          "uncertainty",
+          "date"
+        ]
+      },
+      "route": "controlled"
+    },
+    {
+      "code": "CO",
+      "name": "Commercial offer",
+      "deliverable_id": null,
+      "used_by": "offer",
+      "file": "word/MTH-TPL-CO_Commercial_Offer.docx",
+      "client_facing": true,
+      "layout": "cover",
+      "has_signature_tag": true,
+      "fields": [
+        "document_title",
+        "document_subtitle",
+        "document_no",
+        "revision",
+        "issue_date",
+        "prepared_for",
+        "client_reference",
+        "prepared_by",
+        "checked_by",
+        "status",
+        "recipient_name",
+        "recipient_title",
+        "recipient_salutation",
+        "letter_body",
+        "scope_statement",
+        "total_ex_vat",
+        "currency",
+        "pricing_notes",
+        "tolerance_text",
+        "assumptions_exclusions",
+        "client_inputs",
+        "validity",
+        "payment_terms",
+        "other_terms",
+        "project_name"
+      ],
+      "images": [
+        "signature_ceo"
+      ],
+      "loops": {
+        "deliverables": [
+          "id",
+          "name",
+          "format",
+          "due"
+        ],
+        "price_lines": [
+          "item",
+          "description",
+          "unit",
+          "qty",
+          "rate",
+          "amount"
+        ],
+        "milestones": [
+          "no",
+          "name",
+          "share",
+          "date"
+        ]
+      },
+      "route": "controlled"
+    },
+    {
+      "code": "LTR",
+      "name": "Letter",
+      "deliverable_id": null,
+      "used_by": "all",
+      "file": "word/MTH-TPL-LTR_Letter.docx",
+      "client_facing": true,
+      "layout": "short",
+      "has_signature_tag": true,
+      "fields": [
+        "document_no",
+        "issue_date",
+        "recipient_name",
+        "recipient_title",
+        "prepared_for",
+        "document_title",
+        "recipient_salutation",
+        "letter_body",
+        "revision",
+        "project_name"
+      ],
+      "images": [
+        "signature_ceo"
+      ],
+      "loops": {},
+      "route": "controlled"
+    },
+    {
+      "code": "MIN",
+      "name": "Meeting minutes",
+      "deliverable_id": null,
+      "used_by": "all",
+      "file": "word/MTH-TPL-MIN_Meeting_Minutes.docx",
+      "client_facing": false,
+      "layout": "short",
+      "has_signature_tag": false,
+      "fields": [
+        "meeting_title",
+        "meeting_date",
+        "project_code",
+        "location",
+        "chair",
+        "prepared_by",
+        "next_meeting",
+        "document_no",
+        "revision",
+        "project_name"
+      ],
+      "images": [],
+      "loops": {
+        "attendees": [
+          "name",
+          "role",
+          "attendance"
+        ],
+        "topics": [
+          "no",
+          "topic",
+          "summary"
+        ],
+        "decisions": [
+          "id",
+          "decision",
+          "by"
+        ],
+        "actions": [
+          "id",
+          "action",
+          "owner",
+          "due"
+        ]
+      },
+      "route": "internal"
+    },
+    {
+      "code": "MSR",
+      "name": "Study report",
+      "deliverable_id": "D-01",
+      "used_by": "study",
+      "file": "word/MTH-TPL-MSR_Study_Report.docx",
+      "client_facing": true,
+      "layout": "cover",
+      "has_signature_tag": true,
+      "fields": [
+        "document_title",
+        "document_subtitle",
+        "document_no",
+        "revision",
+        "issue_date",
+        "prepared_for",
+        "client_reference",
+        "prepared_by",
+        "checked_by",
+        "status",
+        "recommendation",
+        "option_name",
+        "year0_cost",
+        "life_achieved",
+        "condition",
+        "condition_gate",
+        "fallback",
+        "scope_statement",
+        "basis_text",
+        "damage_mechanisms_text",
+        "selection_text",
+        "fabrication_text",
+        "process_control_text",
+        "economics_text",
+        "cost_basis",
+        "follow_on_text",
+        "project_name"
+      ],
+      "images": [
+        "signature_ceo"
+      ],
+      "loops": {
+        "compliance": [
+          "clause",
+          "requirement",
+          "status",
+          "section"
+        ],
+        "mechanisms": [
+          "mechanism",
+          "location",
+          "rate",
+          "source"
+        ],
+        "options": [
+          "name",
+          "cost",
+          "life",
+          "reason"
+        ],
+        "lcc": [
+          "name",
+          "y10",
+          "y15",
+          "y20"
+        ],
+        "assumptions": [
+          "id",
+          "parameter",
+          "value",
+          "source_label",
+          "owner",
+          "effect"
+        ],
+        "references": [
+          "id",
+          "document",
+          "locator"
+        ],
+        "revisions": [
+          "rev",
+          "date",
+          "description",
+          "approved_by"
+        ]
+      },
+      "route": "controlled"
+    },
+    {
+      "code": "PSR",
+      "name": "Project status report",
+      "deliverable_id": null,
+      "used_by": "all",
+      "file": "word/MTH-TPL-PSR_Project_Status_Report.docx",
+      "client_facing": false,
+      "layout": "short",
+      "has_signature_tag": false,
+      "fields": [
+        "project_code",
+        "project_name",
+        "period",
+        "project_lead",
+        "stage",
+        "health",
+        "forecast_finish",
+        "summary",
+        "hours_budget",
+        "hours_used",
+        "hours_eac",
+        "hours_variance",
+        "next_period",
+        "document_no",
+        "revision"
+      ],
+      "images": [],
+      "loops": {
+        "health_rows": [
+          "dimension",
+          "status",
+          "reason"
+        ],
+        "milestones": [
+          "name",
+          "baseline",
+          "forecast",
+          "status"
+        ],
+        "attention": [
+          "id",
+          "type",
+          "item",
+          "owner",
+          "due"
+        ]
+      },
+      "route": "internal"
+    },
+    {
+      "code": "STD",
+      "name": "Standard or procedure",
+      "deliverable_id": null,
+      "used_by": "internal",
+      "file": "word/MTH-TPL-STD_Standard_or_Procedure.docx",
+      "client_facing": false,
+      "layout": "cover",
+      "has_signature_tag": true,
+      "fields": [
+        "document_title",
+        "document_subtitle",
+        "document_no",
+        "revision",
+        "issue_date",
+        "prepared_for",
+        "client_reference",
+        "prepared_by",
+        "checked_by",
+        "status",
+        "purpose",
+        "scope_statement",
+        "principles",
+        "requirements",
+        "pdca_plan",
+        "pdca_do",
+        "pdca_check",
+        "pdca_act",
+        "project_name"
+      ],
+      "images": [
+        "signature_ceo"
+      ],
+      "loops": {
+        "references": [
+          "document",
+          "use"
+        ],
+        "terms": [
+          "term",
+          "definition"
+        ],
+        "roles": [
+          "role",
+          "responsibility"
+        ],
+        "records": [
+          "record",
+          "owner",
+          "retention"
+        ],
+        "measures": [
+          "measure",
+          "definition",
+          "target"
+        ],
+        "revisions": [
+          "rev",
+          "date",
+          "description",
+          "approved_by"
+        ]
+      },
+      "route": "controlled"
+    },
+    {
+      "code": "TN",
+      "name": "Technical note",
+      "deliverable_id": "TN",
+      "used_by": "study",
+      "file": "word/MTH-TPL-TN_Technical_Note.docx",
+      "client_facing": true,
+      "layout": "cover",
+      "has_signature_tag": true,
+      "fields": [
+        "document_title",
+        "document_subtitle",
+        "document_no",
+        "revision",
+        "issue_date",
+        "prepared_for",
+        "client_reference",
+        "prepared_by",
+        "checked_by",
+        "status",
+        "answer",
+        "purpose",
+        "background",
+        "options_text",
+        "recommendation",
+        "project_name"
+      ],
+      "images": [
+        "signature_ceo"
+      ],
+      "loops": {
+        "findings": [
+          "no",
+          "finding",
+          "evidence",
+          "label"
+        ],
+        "revisions": [
+          "rev",
+          "date",
+          "description",
+          "approved_by"
+        ]
+      },
+      "route": "controlled"
+    }
+  ],
+  "powerpoint": [
+    {
+      "code": "PRS",
+      "name": "Executive deck",
+      "deliverable_id": "D-03",
+      "used_by": "study",
+      "file": "powerpoint/MTH-TPL-PRS_Executive_Deck.pptx",
+      "client_facing": true,
+      "fields": [
+        "document_title",
+        "document_subtitle",
+        "prepared_for",
+        "issue_date",
+        "document_no",
+        "revision",
+        "problem_headline",
+        "problem_text",
+        "problem_cost",
+        "problem_risk",
+        "project_name",
+        "solution_headline",
+        "z1_zone",
+        "z1_threat",
+        "z1_solution",
+        "z1_life",
+        "z2_zone",
+        "z2_threat",
+        "z2_solution",
+        "z2_life",
+        "z3_zone",
+        "z3_threat",
+        "z3_solution",
+        "z3_life",
+        "z4_zone",
+        "z4_threat",
+        "z4_solution",
+        "z4_life",
+        "selection_headline",
+        "selected_text",
+        "rejected_text",
+        "control_headline",
+        "p1_parameter",
+        "p1_limit",
+        "p1_today",
+        "p1_owner",
+        "p2_parameter",
+        "p2_limit",
+        "p2_today",
+        "p2_owner",
+        "p3_parameter",
+        "p3_limit",
+        "p3_today",
+        "p3_owner",
+        "p4_parameter",
+        "p4_limit",
+        "p4_today",
+        "p4_owner",
+        "economics_headline",
+        "o1_name",
+        "o1_capex",
+        "o1_y10",
+        "o1_y15",
+        "o1_y20",
+        "o2_name",
+        "o2_capex",
+        "o2_y10",
+        "o2_y15",
+        "o2_y20",
+        "o3_name",
+        "o3_capex",
+        "o3_y10",
+        "o3_y15",
+        "o3_y20",
+        "break_even",
+        "conditions_headline",
+        "c1_condition",
+        "c1_check",
+        "c1_date",
+        "c1_fallback",
+        "c2_condition",
+        "c2_check",
+        "c2_date",
+        "c2_fallback",
+        "c3_condition",
+        "c3_check",
+        "c3_date",
+        "c3_fallback",
+        "decision_headline",
+        "decision_text",
+        "step1_date",
+        "step1_text",
+        "step2_date",
+        "step2_text",
+        "step3_date",
+        "step3_text"
+      ],
+      "note": "Header tags sit in the slide layout, not on the slides",
+      "route": "controlled"
+    }
+  ],
+  "excel": [
+    {
+      "code": "REG",
+      "deliverable_id": "D-01-B",
+      "name": "Component register",
+      "file": "excel/MTH-TPL-REG_Component_Register.xlsx",
+      "client_facing": true,
+      "route": "controlled"
+    },
+    {
+      "code": "CBA",
+      "deliverable_id": "D-02",
+      "name": "Economic model",
+      "file": "excel/MTH-TPL-CBA_Economic_Model.xlsx",
+      "client_facing": true,
+      "route": "controlled"
+    },
+    {
+      "code": "PRG",
+      "deliverable_id": null,
+      "name": "Project registers export",
+      "file": "excel/MTH-TPL-PRG_Project_Registers.xlsx",
+      "client_facing": false,
+      "route": "internal"
+    },
+    {
+      "code": "PLN",
+      "deliverable_id": null,
+      "name": "Project plan and hours",
+      "file": "excel/MTH-TPL-PLN_Project_Plan_and_Hours.xlsx",
+      "client_facing": false,
+      "route": "internal"
+    }
+  ],
+  "excel_header_tags": [
+    "document_no",
+    "revision",
+    "issue_date",
+    "project_code"
+  ],
+  "email": [
+    {
+      "code": "TR",
+      "name": "Transmittal email",
+      "file": "email/MTH-TPL-TR_Transmittal_Email.md",
+      "client_facing": true,
+      "route": "controlled"
+    }
+  ]
+}

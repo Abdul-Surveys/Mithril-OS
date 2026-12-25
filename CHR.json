@@ -1,0 +1,139 @@
+{
+  "document_title": "Sample document title",
+  "document_subtitle": "Sample subtitle",
+  "document_no": "MTH-DEMO-SAMPLE-CHR-001",
+  "revision": "A",
+  "issue_date": "15 January 2027",
+  "prepared_for": "Sample Client Co.",
+  "client_reference": "RFQ-0001",
+  "prepared_by": "Sample Engineer",
+  "checked_by": "Sample Checker",
+  "status": "Draft for internal review",
+  "project_code": "DEMO",
+  "client_name": "Sample client name",
+  "business_unit": "Sample business unit",
+  "project_type": "Sample project type",
+  "project_lead": "Sample project lead",
+  "start_date": "Sample start date",
+  "target_finish": "Sample target finish",
+  "hours_budget": "Sample hours budget",
+  "contract_value": "Sample contract value",
+  "purpose": "Sample purpose",
+  "in_scope": "Sample in scope",
+  "out_of_scope": "Sample out of scope",
+  "project_name": "Sample Project",
+  "success_measures": [
+    {
+      "measure": "Sample measure 1",
+      "target": "Sample target 1",
+      "method": "Sample method 1"
+    },
+    {
+      "measure": "Sample measure 2",
+      "target": "Sample target 2",
+      "method": "Sample method 2"
+    },
+    {
+      "measure": "Sample measure 3",
+      "target": "Sample target 3",
+      "method": "Sample method 3"
+    }
+  ],
+  "deliverables": [
+    {
+      "id": "Sample id 1",
+      "name": "Sample name 1",
+      "owner": "Sample owner 1",
+      "due": "Sample due 1"
+    },
+    {
+      "id": "Sample id 2",
+      "name": "Sample name 2",
+      "owner": "Sample owner 2",
+      "due": "Sample due 2"
+    },
+    {
+      "id": "Sample id 3",
+      "name": "Sample name 3",
+      "owner": "Sample owner 3",
+      "due": "Sample due 3"
+    }
+  ],
+  "team": [
+    {
+      "name": "Sample name 1",
+      "role": "Sample role 1",
+      "hours": "Sample hours 1"
+    },
+    {
+      "name": "Sample name 2",
+      "role": "Sample role 2",
+      "hours": "Sample hours 2"
+    },
+    {
+      "name": "Sample name 3",
+      "role": "Sample role 3",
+      "hours": "Sample hours 3"
+    }
+  ],
+  "data_requests": [
+    {
+      "id": "Sample id 1",
+      "item": "1",
+      "owner": "Sample owner 1",
+      "due": "Sample due 1"
+    },
+    {
+      "id": "Sample id 2",
+      "item": "2",
+      "owner": "Sample owner 2",
+      "due": "Sample due 2"
+    },
+    {
+      "id": "Sample id 3",
+      "item": "3",
+      "owner": "Sample owner 3",
+      "due": "Sample due 3"
+    }
+  ],
+  "risks": [
+    {
+      "id": "Sample id 1",
+      "risk": "Sample risk 1",
+      "rating": "Sample rating 1",
+      "response": "Sample response 1"
+    },
+    {
+      "id": "Sample id 2",
+      "risk": "Sample risk 2",
+      "rating": "Sample rating 2",
+      "response": "Sample response 2"
+    },
+    {
+      "id": "Sample id 3",
+      "risk": "Sample risk 3",
+      "rating": "Sample rating 3",
+      "response": "Sample response 3"
+    }
+  ],
+  "gates": [
+    {
+      "code": "Sample code 1",
+      "criteria": "Sample criteria 1",
+      "approver": "Sample approver 1",
+      "date": "Sample date 1"
+    },
+    {
+      "code": "Sample code 2",
+      "criteria": "Sample criteria 2",
+      "approver": "Sample approver 2",
+      "date": "Sample date 2"
+    },
+    {
+      "code": "Sample code 3",
+      "criteria": "Sample criteria 3",
+      "approver": "Sample approver 3",
+      "date": "Sample date 3"
+    }
+  ]
+}

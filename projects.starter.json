@@ -1,0 +1,86 @@
+{
+  "note": "Starter list for import. Stage, code, lead and dates must be confirmed by the CEO in the import screen before anything is created. Holds no prices.",
+  "projects": [
+    {
+      "name": "PPC Modernisation Programme",
+      "client": "Petroleum Pipelines Company",
+      "project_type": "programme",
+      "stated_status": "Active since September 2025",
+      "known_document_nos": "MTH-PPCMOD-PPC-*",
+      "code": "CONFIRM",
+      "lead": "CONFIRM"
+    },
+    {
+      "name": "Delta Fertilizers modernisation programme",
+      "client": "Delta Fertilizers Company",
+      "project_type": "programme",
+      "stated_status": "Started October 2026",
+      "known_document_nos": "",
+      "code": "CONFIRM",
+      "lead": "CONFIRM"
+    },
+    {
+      "name": "Sonker jetty cathodic protection",
+      "client": "Sonker Energy",
+      "project_type": "study",
+      "stated_status": "Appointed January 2026",
+      "known_document_nos": "SON-CP-HEC-001",
+      "code": "CONFIRM",
+      "lead": "CONFIRM"
+    },
+    {
+      "name": "Sonker CP monitoring visits",
+      "client": "Sonker Energy",
+      "project_type": "field_service",
+      "stated_status": "Ongoing, every six months",
+      "known_document_nos": "",
+      "code": "CONFIRM",
+      "lead": "CONFIRM"
+    },
+    {
+      "name": "VDU overhead material upgrade (MOC-210067)",
+      "client": "ONSPEC, for ERC",
+      "project_type": "study",
+      "stated_status": "Rev 0 set issued 15 December 2026",
+      "known_document_nos": "MTH-VDU-ONSPEC-*",
+      "code": "CONFIRM",
+      "lead": "CONFIRM"
+    },
+    {
+      "name": "PSAIM budgetary offer",
+      "client": "ONSPEC; BV Egypt",
+      "project_type": "offer",
+      "stated_status": "Submitted November 2026",
+      "known_document_nos": "MTH-PSAIM-*",
+      "code": "CONFIRM",
+      "lead": "CONFIRM"
+    },
+    {
+      "name": "Turkmenistan LRUT offer",
+      "client": "ES Depginli Adim",
+      "project_type": "offer",
+      "stated_status": "Prepared November 2026",
+      "known_document_nos": "MTH-LRUT-ESDA-TCO-001",
+      "code": "CONFIRM",
+      "lead": "CONFIRM"
+    },
+    {
+      "name": "Aqaba LPG spheres process safety offer",
+      "client": "Bureau Veritas",
+      "project_type": "offer",
+      "stated_status": "Prepared December 2026",
+      "known_document_nos": "",
+      "code": "CONFIRM",
+      "lead": "CONFIRM"
+    },
+    {
+      "name": "Barrier Status Tool",
+      "client": "Bapetco",
+      "project_type": "software",
+      "stated_status": "Specification Rev 0",
+      "known_document_nos": "MTH-BST-FSD-001",
+      "code": "CONFIRM",
+      "lead": "CONFIRM"
+    }
+  ]
+}

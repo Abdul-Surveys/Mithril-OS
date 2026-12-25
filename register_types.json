@@ -1,0 +1,190 @@
+{
+  "id_format": "{CODE}-{number:02d}, one sequence per project and type, never reused",
+  "types": [
+    {
+      "code": "DEP",
+      "name": "Assumptions register",
+      "statuses": [
+        "open",
+        "confirmed",
+        "closed"
+      ],
+      "fields": [
+        "parameter",
+        "value_used",
+        "unit",
+        "label[VS|VC|EA|IN]",
+        "source",
+        "drives",
+        "sensitivity_tested",
+        "owner",
+        "client_action",
+        "effect_if_changed"
+      ],
+      "basis": "MTH-QMS-STD-001 Rev 0"
+    },
+    {
+      "code": "CRS",
+      "name": "Review comments",
+      "statuses": [
+        "open",
+        "closed",
+        "left_open"
+      ],
+      "fields": [
+        "document_no",
+        "revision",
+        "location",
+        "comment",
+        "severity[major|minor|editorial]",
+        "raised_by",
+        "response",
+        "reason_if_left_open"
+      ],
+      "basis": "MTH-QMS-STD-001 Rev 0"
+    },
+    {
+      "code": "RSK",
+      "name": "Risks",
+      "statuses": [
+        "open",
+        "closed",
+        "occurred"
+      ],
+      "fields": [
+        "cause_event_effect",
+        "likelihood[1-5]",
+        "impact[1-5]",
+        "response[avoid|reduce|transfer|accept]",
+        "action",
+        "owner",
+        "due_date"
+      ],
+      "basis": "Proposed"
+    },
+    {
+      "code": "ISS",
+      "name": "Issues",
+      "statuses": [
+        "open",
+        "closed"
+      ],
+      "fields": [
+        "issue",
+        "effect",
+        "severity[major|minor]",
+        "action",
+        "owner",
+        "due_date"
+      ],
+      "basis": "Proposed"
+    },
+    {
+      "code": "DEC",
+      "name": "Decisions",
+      "statuses": [
+        "valid",
+        "replaced"
+      ],
+      "fields": [
+        "decision",
+        "reason",
+        "options",
+        "decided_by",
+        "date",
+        "replaces"
+      ],
+      "basis": "Proposed"
+    },
+    {
+      "code": "ACT",
+      "name": "Actions",
+      "statuses": [
+        "open",
+        "in_progress",
+        "done",
+        "cancelled"
+      ],
+      "fields": [
+        "action",
+        "owner",
+        "due_date",
+        "priority[high|normal|low]",
+        "source"
+      ],
+      "basis": "Proposed"
+    },
+    {
+      "code": "DRQ",
+      "name": "Client data requests",
+      "statuses": [
+        "open",
+        "received",
+        "not_available"
+      ],
+      "fields": [
+        "data_needed",
+        "linked_assumption",
+        "client_owner",
+        "requested",
+        "needed_by",
+        "received"
+      ],
+      "basis": "Proposed"
+    },
+    {
+      "code": "CHG",
+      "name": "Scope changes",
+      "statuses": [
+        "pending",
+        "approved",
+        "rejected"
+      ],
+      "fields": [
+        "change",
+        "raised_by",
+        "hours_effect",
+        "cost_effect",
+        "days_effect",
+        "approver",
+        "date"
+      ],
+      "basis": "Proposed"
+    },
+    {
+      "code": "CAR",
+      "name": "Corrective actions",
+      "statuses": [
+        "open",
+        "closed"
+      ],
+      "fields": [
+        "finding",
+        "source",
+        "root_cause",
+        "action",
+        "owner",
+        "due_date",
+        "verified_by"
+      ],
+      "basis": "MTH-QMS-STD-001 Rev 0"
+    },
+    {
+      "code": "PRD",
+      "name": "Predictions to check in the field",
+      "statuses": [
+        "open",
+        "matched",
+        "gap"
+      ],
+      "fields": [
+        "prediction",
+        "value",
+        "uncertainty",
+        "check_date",
+        "measured_value"
+      ],
+      "basis": "MTH-QMS-STD-001 Rev 0"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "note": "Board as stated in December 2026. Emails are blank on purpose: get them from the company OS.",
+  "people": [
+    {
+      "name": "Eng. Abdulrahman El Attar",
+      "company_role": "ceo",
+      "board": true,
+      "discipline": "Turnaround, SAP PM, digital"
+    },
+    {
+      "name": "Eng. Moataz Nour",
+      "company_role": "board",
+      "board": true,
+      "discipline": "Process safety"
+    },
+    {
+      "name": "Eng. Hossam Omar",
+      "company_role": "board",
+      "board": true,
+      "discipline": "Corrosion and cathodic protection"
+    },
+    {
+      "name": "Eng. Ahmed El Gendy",
+      "company_role": "board",
+      "board": true,
+      "discipline": "Inspection and RBI"
+    },
+    {
+      "name": "Eng. Amr Salah",
+      "company_role": "board",
+      "board": true,
+      "discipline": "Reliability and RCM"
+    }
+  ]
+}

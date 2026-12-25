@@ -1,0 +1,17 @@
+/* Mithril brand tokens. Use these names; never hard-code a colour in a component. */
+:root {
+  --mth-brand: #004FFF;
+  --mth-ink: #0A0A0A;
+  --mth-secondary: #6B7785;      /* on white only: 4.56:1 */
+  --mth-border: #C8D2E6;
+  --mth-row-alt: #EDF2FF;
+  --mth-section: #DCE6FF;
+  --mth-white: #FFFFFF;
+  /* proposed for screens, not in the approved pack */
+  --mth-secondary-on-tint: #5A6573; /* 5.29:1 on row-alt, where #6B7785 fails AA */
+  --mth-good: #1B7A3D;  --mth-good-bg: #E8F5EC;
+  --mth-watch: #8A5A00; --mth-watch-bg: #FFF4DB;
+  --mth-bad: #B42318;   --mth-bad-bg: #FDECEA;
+  --mth-font-heading: "Century Gothic", Questrial, "URW Gothic", sans-serif;
+  --mth-font-body: Arial, "Liberation Sans", sans-serif;
+}

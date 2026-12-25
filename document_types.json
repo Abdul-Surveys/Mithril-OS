@@ -1,0 +1,148 @@
+{
+  "number_format": "MTH-[project]-[client]-[type]-[seq]",
+  "sequence": "three digits, per project and type",
+  "revision_path": {
+    "internal_or_client_review": [
+      "A",
+      "B",
+      "C"
+    ],
+    "first_final_issue": "0",
+    "reissue": [
+      "1",
+      "2",
+      "3"
+    ],
+    "rule": "The purchase order's revision path wins where it sets one. The document date is the actual issue date."
+  },
+  "file_name": "{document_no}_Rev{revision}.{ext}",
+  "corporate_numbers": "Internal documents already use other forms, for example MTH-QMS-STD-001 and MTH-CORP-MIN-2026-08-001. Import them as they are.",
+  "types": [
+    {
+      "code": "MSR",
+      "name": "Study report",
+      "status": "in use",
+      "route": "controlled"
+    },
+    {
+      "code": "REG",
+      "name": "Component register",
+      "status": "in use",
+      "route": "controlled"
+    },
+    {
+      "code": "CBA",
+      "name": "Economic model",
+      "status": "in use",
+      "route": "controlled"
+    },
+    {
+      "code": "PRS",
+      "name": "Presentation",
+      "status": "in use",
+      "route": "controlled"
+    },
+    {
+      "code": "TN",
+      "name": "Technical note",
+      "status": "in use",
+      "route": "controlled"
+    },
+    {
+      "code": "TR",
+      "name": "Transmittal",
+      "status": "in use",
+      "route": "controlled"
+    },
+    {
+      "code": "CO",
+      "name": "Commercial offer",
+      "status": "in use",
+      "route": "controlled"
+    },
+    {
+      "code": "TCO",
+      "name": "Technical and commercial offer",
+      "status": "in use",
+      "route": "controlled"
+    },
+    {
+      "code": "TP",
+      "name": "Technical proposal",
+      "status": "in use",
+      "route": "controlled"
+    },
+    {
+      "code": "SP",
+      "name": "Summary proposal",
+      "status": "in use",
+      "route": "controlled"
+    },
+    {
+      "code": "FSD",
+      "name": "Functional specification",
+      "status": "in use",
+      "route": "controlled"
+    },
+    {
+      "code": "MIN",
+      "name": "Meeting minutes",
+      "status": "in use",
+      "route": "internal"
+    },
+    {
+      "code": "STD",
+      "name": "Company standard",
+      "status": "in use",
+      "route": "controlled"
+    },
+    {
+      "code": "CHR",
+      "name": "Project charter",
+      "status": "proposed",
+      "route": "controlled"
+    },
+    {
+      "code": "PSR",
+      "name": "Project status report",
+      "status": "proposed",
+      "route": "internal"
+    },
+    {
+      "code": "BRD",
+      "name": "Board report",
+      "status": "proposed",
+      "route": "controlled"
+    },
+    {
+      "code": "LTR",
+      "name": "Letter",
+      "status": "proposed",
+      "route": "controlled"
+    },
+    {
+      "code": "PLN",
+      "name": "Project plan and hours",
+      "status": "proposed",
+      "route": "internal"
+    },
+    {
+      "code": "PRG",
+      "name": "Project registers",
+      "status": "proposed",
+      "route": "internal"
+    },
+    {
+      "code": "CHK",
+      "name": "Issue checklist",
+      "status": "proposed",
+      "route": "internal"
+    },
+    {
+      "code": "COR",
+      "name": "Close-out report",
+      "status": "proposed",
+      "route": "controlled"
+    }
+  ]
+}

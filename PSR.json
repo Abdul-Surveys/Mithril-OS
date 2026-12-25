@@ -1,0 +1,77 @@
+{
+  "project_code": "DEMO",
+  "project_name": "Sample Project",
+  "period": "Sample period",
+  "project_lead": "Sample project lead",
+  "stage": "2 Analysis",
+  "health": "Amber",
+  "forecast_finish": "Sample forecast finish",
+  "summary": "Sample data only.\nThis second line proves that line breaks work.",
+  "hours_budget": "Sample hours budget",
+  "hours_used": "Sample hours used",
+  "hours_eac": "Sample hours eac",
+  "hours_variance": "Sample hours variance",
+  "next_period": "Sample next period",
+  "document_no": "MTH-DEMO-SAMPLE-PSR-001",
+  "revision": "A",
+  "health_rows": [
+    {
+      "dimension": "Sample dimension 1",
+      "status": "Sample status 1",
+      "reason": "Sample reason 1"
+    },
+    {
+      "dimension": "Sample dimension 2",
+      "status": "Sample status 2",
+      "reason": "Sample reason 2"
+    },
+    {
+      "dimension": "Sample dimension 3",
+      "status": "Sample status 3",
+      "reason": "Sample reason 3"
+    }
+  ],
+  "milestones": [
+    {
+      "name": "Sample name 1",
+      "baseline": "Sample baseline 1",
+      "forecast": "Sample forecast 1",
+      "status": "Sample status 1"
+    },
+    {
+      "name": "Sample name 2",
+      "baseline": "Sample baseline 2",
+      "forecast": "Sample forecast 2",
+      "status": "Sample status 2"
+    },
+    {
+      "name": "Sample name 3",
+      "baseline": "Sample baseline 3",
+      "forecast": "Sample forecast 3",
+      "status": "Sample status 3"
+    }
+  ],
+  "attention": [
+    {
+      "id": "Sample id 1",
+      "type": "Sample type 1",
+      "item": "1",
+      "owner": "Sample owner 1",
+      "due": "Sample due 1"
+    },
+    {
+      "id": "Sample id 2",
+      "type": "Sample type 2",
+      "item": "2",
+      "owner": "Sample owner 2",
+      "due": "Sample due 2"
+    },
+    {
+      "id": "Sample id 3",
+      "type": "Sample type 3",
+      "item": "3",
+      "owner": "Sample owner 3",
+      "due": "Sample due 3"
+    }
+  ]
+}

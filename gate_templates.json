@@ -1,0 +1,358 @@
+{
+  "note": "approved=true comes from an issued Mithril standard. approved=false is a proposal: load it, but show 'Proposed' until the CEO approves it.",
+  "templates": [
+    {
+      "project_type": "study",
+      "name": "Engineering study",
+      "basis": "MTH-QMS-STD-001 Rev 0",
+      "approved": true,
+      "steps": [
+        {
+          "code": "G0",
+          "stage": "Enquiry review",
+          "approver_role": "ceo",
+          "exit_criteria": [
+            "Go or no-go decided by the CEO",
+            "Scope and value-add note agreed"
+          ]
+        },
+        {
+          "code": "G1",
+          "stage": "Kick-off and basis",
+          "approver_role": "ceo",
+          "exit_criteria": [
+            "Independent checker named",
+            "Data request sent to the client",
+            "Basis and design life agreed in writing"
+          ]
+        },
+        {
+          "code": "G2",
+          "stage": "Analysis",
+          "approver_role": "lead",
+          "exit_criteria": [
+            "Draft set complete (Rev A)",
+            "Every value labelled [VS], [VC], [EA] or [IN]"
+          ]
+        },
+        {
+          "code": "G3",
+          "stage": "Independent check",
+          "approver_role": "checker",
+          "exit_criteria": [
+            "All review comments closed, or left open with a stated reason",
+            "Cross-document consistency checked",
+            "Economic model recalculated with zero errors"
+          ]
+        },
+        {
+          "code": "G4",
+          "stage": "Issue",
+          "approver_role": "ceo",
+          "exit_criteria": [
+            "Issue checklist (Annex A) fully ticked or waived in writing",
+            "CEO signs and issues Rev 0"
+          ]
+        },
+        {
+          "code": "G5",
+          "stage": "Follow-up and close-out",
+          "approver_role": "ceo",
+          "exit_criteria": [
+            "Client accepts, or client comments closed",
+            "Close-out review held"
+          ]
+        }
+      ]
+    },
+    {
+      "project_type": "offer",
+      "name": "Commercial offer or tender",
+      "basis": "Proposed",
+      "approved": false,
+      "steps": [
+        {
+          "code": "G0",
+          "stage": "Bid decision",
+          "approver_role": "ceo",
+          "exit_criteria": [
+            "Go or no-go decided",
+            "Offer lead and checker named"
+          ]
+        },
+        {
+          "code": "G1",
+          "stage": "Scope and price build-up",
+          "approver_role": "lead",
+          "exit_criteria": [
+            "Priced quantities and tolerance set",
+            "Assumptions and exclusions listed"
+          ]
+        },
+        {
+          "code": "G2",
+          "stage": "Independent check",
+          "approver_role": "checker",
+          "exit_criteria": [
+            "Totals recalculated",
+            "Technical and commercial parts agree"
+          ]
+        },
+        {
+          "code": "G3",
+          "stage": "Approval and submission",
+          "approver_role": "ceo",
+          "exit_criteria": [
+            "CEO signs",
+            "Submitted before the deadline"
+          ]
+        },
+        {
+          "code": "G4",
+          "stage": "Outcome",
+          "approver_role": "ceo",
+          "exit_criteria": [
+            "Won, lost or no decision recorded with the reason"
+          ]
+        }
+      ]
+    },
+    {
+      "project_type": "field_service",
+      "name": "Field service or site visit",
+      "basis": "Proposed",
+      "approved": false,
+      "steps": [
+        {
+          "code": "G0",
+          "stage": "Request accepted",
+          "approver_role": "ceo",
+          "exit_criteria": [
+            "Scope, rate and dates agreed"
+          ]
+        },
+        {
+          "code": "G1",
+          "stage": "Ready to mobilise",
+          "approver_role": "lead",
+          "exit_criteria": [
+            "Permits, safety documents and access confirmed",
+            "Team and equipment confirmed"
+          ]
+        },
+        {
+          "code": "G2",
+          "stage": "Site work complete",
+          "approver_role": "lead",
+          "exit_criteria": [
+            "Readings and photos uploaded",
+            "Client site sign-off received"
+          ]
+        },
+        {
+          "code": "G3",
+          "stage": "Report issued",
+          "approver_role": "ceo",
+          "exit_criteria": [
+            "Independent check closed",
+            "Report issued"
+          ]
+        },
+        {
+          "code": "G4",
+          "stage": "Close-out",
+          "approver_role": "ceo",
+          "exit_criteria": [
+            "Actions from the visit assigned",
+            "Invoice raised"
+          ]
+        }
+      ]
+    },
+    {
+      "project_type": "software",
+      "name": "Software or AI product",
+      "basis": "Software Assurance & Governance Framework, 30 Nov 2026",
+      "approved": false,
+      "steps": [
+        {
+          "code": "G0",
+          "stage": "Plan",
+          "approver_role": "ceo",
+          "exit_criteria": [
+            "Acceptance criteria, risk tier and expected answers approved"
+          ]
+        },
+        {
+          "code": "G1",
+          "stage": "Generate",
+          "approver_role": "lead",
+          "exit_criteria": [
+            "Clean pre-commit run",
+            "Focused change linked to its plan"
+          ]
+        },
+        {
+          "code": "G2",
+          "stage": "Test",
+          "approver_role": "lead",
+          "exit_criteria": [
+            "All tests pass",
+            "Coverage and mutation thresholds met"
+          ]
+        },
+        {
+          "code": "G3",
+          "stage": "Review",
+          "approver_role": "checker",
+          "exit_criteria": [
+            "Approvals for the tier received",
+            "No unresolved high findings"
+          ]
+        },
+        {
+          "code": "G4",
+          "stage": "Validate",
+          "approver_role": "checker",
+          "exit_criteria": [
+            "Signed validation report"
+          ]
+        },
+        {
+          "code": "G5",
+          "stage": "Ship",
+          "approver_role": "ceo",
+          "exit_criteria": [
+            "Verdict is Ship or Ship with conditions",
+            "Rollback tested"
+          ]
+        }
+      ]
+    },
+    {
+      "project_type": "programme",
+      "name": "Long programme with child projects",
+      "basis": "Proposed",
+      "approved": false,
+      "steps": [
+        {
+          "code": "G0",
+          "stage": "Mobilise",
+          "approver_role": "ceo",
+          "exit_criteria": [
+            "Charter approved",
+            "Governance and reporting agreed"
+          ]
+        },
+        {
+          "code": "G1",
+          "stage": "Baseline",
+          "approver_role": "ceo",
+          "exit_criteria": [
+            "Schedule and hours baseline approved"
+          ]
+        },
+        {
+          "code": "G2",
+          "stage": "Deliver",
+          "approver_role": "ceo",
+          "exit_criteria": [
+            "All child projects closed or handed over"
+          ]
+        },
+        {
+          "code": "G3",
+          "stage": "Close-out",
+          "approver_role": "ceo",
+          "exit_criteria": [
+            "Client acceptance received",
+            "Lessons recorded"
+          ]
+        }
+      ]
+    },
+    {
+      "project_type": "manufacturing",
+      "name": "Manufacturing order",
+      "basis": "Proposed",
+      "approved": false,
+      "steps": [
+        {
+          "code": "G0",
+          "stage": "Order review",
+          "approver_role": "ceo",
+          "exit_criteria": [
+            "Specification, quantity, price and date agreed"
+          ]
+        },
+        {
+          "code": "G1",
+          "stage": "Material release",
+          "approver_role": "checker",
+          "exit_criteria": [
+            "Material certificates checked",
+            "Drawings approved"
+          ]
+        },
+        {
+          "code": "G2",
+          "stage": "Production",
+          "approver_role": "lead",
+          "exit_criteria": [
+            "Batch complete"
+          ]
+        },
+        {
+          "code": "G3",
+          "stage": "Inspection",
+          "approver_role": "checker",
+          "exit_criteria": [
+            "Dimensions and finish accepted",
+            "Certificates compiled"
+          ]
+        },
+        {
+          "code": "G4",
+          "stage": "Delivery and close-out",
+          "approver_role": "ceo",
+          "exit_criteria": [
+            "Delivered and accepted",
+            "Invoice raised"
+          ]
+        }
+      ]
+    },
+    {
+      "project_type": "internal",
+      "name": "Internal project",
+      "basis": "Proposed",
+      "approved": false,
+      "steps": [
+        {
+          "code": "G0",
+          "stage": "Approve",
+          "approver_role": "ceo",
+          "exit_criteria": [
+            "Purpose, owner and budget agreed"
+          ]
+        },
+        {
+          "code": "G1",
+          "stage": "Deliver",
+          "approver_role": "lead",
+          "exit_criteria": [
+            "Deliverables complete and checked"
+          ]
+        },
+        {
+          "code": "G2",
+          "stage": "Close-out",
+          "approver_role": "ceo",
+          "exit_criteria": [
+            "Result compared with purpose"
+          ]
+        }
+      ]
+    }
+  ]
+}

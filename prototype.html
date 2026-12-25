@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mithril Projects: layout reference</title>
+<style>
+/* Mithril brand tokens. Use these names; never hard-code a colour in a component. */
+:root {
+  --mth-brand: #004FFF;
+  --mth-ink: #0A0A0A;
+  --mth-secondary: #6B7785;      /* on white only: 4.56:1 */
+  --mth-border: #C8D2E6;
+  --mth-row-alt: #EDF2FF;
+  --mth-section: #DCE6FF;
+  --mth-white: #FFFFFF;
+  /* proposed for screens, not in the approved pack */
+  --mth-secondary-on-tint: #5A6573; /* 5.29:1 on row-alt, where #6B7785 fails AA */
+  --mth-good: #1B7A3D;  --mth-good-bg: #E8F5EC;
+  --mth-watch: #8A5A00; --mth-watch-bg: #FFF4DB;
+  --mth-bad: #B42318;   --mth-bad-bg: #FDECEA;
+  --mth-font-heading: "Century Gothic", Questrial, "URW Gothic", sans-serif;
+  --mth-font-body: Arial, "Liberation Sans", sans-serif;
+}
+*{box-sizing:border-box}body{margin:0;background:#F7F9FE;color:var(--mth-ink);font:15px/1.5 var(--mth-font-body)}
+h1,h2,h3{font-family:var(--mth-font-heading);line-height:1.25;margin:0;text-wrap:balance}h1{font-size:26px}h2{font-size:18px;color:var(--mth-brand)}h3{font-size:15px}
+header{background:#fff;border-bottom:2px solid var(--mth-brand);display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;padding:10px 20px}
+.logo{display:flex;align-items:center;gap:10px;font:700 16px var(--mth-font-heading)}.logo svg{width:28px;height:28px}
+nav{display:flex;gap:4px;overflow-x:auto}nav a{padding:10px 14px;min-height:44px;color:var(--mth-ink);text-decoration:none;border-radius:6px;white-space:nowrap}nav a[aria-current]{background:var(--mth-section);color:var(--mth-ink);font-weight:700}
+main{max-width:1200px;margin:0 auto;padding:24px 20px 60px}section{display:none}section.on{display:grid;gap:24px}
+.card{background:#fff;border:1px solid var(--mth-border);border-radius:8px;padding:18px;min-width:0}.head{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+.muted{color:var(--mth-secondary-on-tint)}p{margin:4px 0}.btn{font:700 15px var(--mth-font-body);min-height:44px;padding:0 18px;border-radius:6px;border:1px solid var(--mth-brand);background:var(--mth-brand);color:#fff;cursor:pointer}.btn.alt{background:#fff;color:var(--mth-brand)}
+:focus-visible{outline:3px solid var(--mth-ink);outline-offset:2px}
+.st{display:inline-flex;gap:6px;align-items:center;font-weight:700;font-size:13px;padding:3px 9px;border-radius:4px;white-space:nowrap}.good{color:var(--mth-good);background:var(--mth-good-bg)}.watch{color:var(--mth-watch);background:var(--mth-watch-bg)}.bad{color:var(--mth-bad);background:var(--mth-bad-bg)}.unk{color:var(--mth-secondary-on-tint);background:var(--mth-row-alt)}
+table{width:100%;border-collapse:collapse;font-size:14px}th{background:var(--mth-brand);color:#fff;text-align:start;padding:9px 10px;font-size:13px}td{padding:10px;border-bottom:1px solid var(--mth-border)}tbody tr:nth-child(even){background:var(--mth-row-alt)}td a{color:var(--mth-brand);font-weight:700}
+.two{display:grid;grid-template-columns:3fr 2fr;gap:24px;align-items:start}.row{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--mth-border)}.row:last-child{border:0}.row>div{min-width:0;flex:1 1 220px}
+.gates{list-style:none;padding:0;margin:14px 0;display:grid;grid-template-columns:repeat(6,1fr);gap:8px}.gates li{border:1px solid var(--mth-border);border-radius:6px;padding:10px;font-size:13px}.gates .done{background:var(--mth-good-bg)}.gates .now{border:2px solid var(--mth-brand);background:var(--mth-row-alt)}.gates b{display:block;font-size:14px}
+label{display:block;font-weight:700;margin-top:12px}input,select{width:100%;min-height:44px;font:16px var(--mth-font-body);padding:0 10px;border:1px solid var(--mth-secondary);border-radius:6px;background:#fff}.need{border:2px solid var(--mth-bad)}.src{font-size:13px;color:var(--mth-secondary-on-tint)}
+.page{background:#fff;border:1px solid var(--mth-border);aspect-ratio:210/297;padding:9%;max-width:400px;margin:auto;font-size:11px}.page svg{width:34px}.page h3{font-size:18px;color:var(--mth-brand);margin:12% 0 2%}.page hr{border:0;border-top:3px solid var(--mth-brand)}.page td{padding:4px 6px;font-size:10px}
+.note{background:var(--mth-section);border-inline-start:4px solid var(--mth-brand);padding:10px 14px;margin:0 0 20px}
+@media(max-width:800px){.two{grid-template-columns:1fr}.gates{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}main{padding-inline:14px}
+.stack thead{position:absolute;clip-path:inset(50%);height:1px;overflow:hidden}.stack tr{display:block;padding:10px 0;border-bottom:1px solid var(--mth-border)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:4px 10px;text-align:end}.stack td::before{content:attr(data-l);color:var(--mth-secondary-on-tint);text-align:start}}
+</style></head><body>
+<header><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 173 173" aria-hidden="true"><path fill="#004FFF" fill-rule="evenodd" d="M21.5 0L150.5 0L172 21.75L150.5 43.5L107.5 43.5L86 22L64.5 43.5L21.5 43.5L0 21.75ZM21.5 65L43.0 86.5L43.0 151.5L21.5 173L0.0 151.5L0.0 86.5ZM86 43.5L107.5 65.0L107.5 151.5L86 173L64.5 151.5L64.5 65.0ZM150.5 65L172.0 86.5L172.0 151.5L150.5 173L129.0 151.5L129.0 86.5Z"/></svg><span>Mithril Projects</span></div>
+<nav aria-label="Main"><a href="#board">Board view</a><a href="#project">Project</a><a href="#work">My work</a><a href="#doc">New document</a></nav></header>
+<main><p class="note">Layout reference for the coding agent. Every project, person and number here is invented.</p>
+<section id="board"><div class="head"><div><h1>2 of 5 projects need attention</h1><p class="muted">15 January 2027. All business units.</p></div><button class="btn alt" type="button">Create board report</button></div>
+<div class="card"><h2>Waiting for you</h2><div class="row"><div><b>Approve MTH-DEMOA-CLIENTA-MSR-001 Rev. 0</b><p class="muted">Checked by Checker One. Checklist 15 of 15. Due today.</p></div><button class="btn" type="button">Review and approve</button></div><div class="row"><div><b>Decide: bid for Demo tender E?</b><p class="muted">Recommendation: bid. 3 of 5 members have replied. Due 18 Jan 2027.</p></div><button class="btn alt" type="button">Open decision</button></div></div>
+<div class="card"><h2>Off track</h2><div class="row"><div><b>Demo B: jetty survey</b><p>Finish slipped 21 days. Site access was refused twice.</p><p class="muted">Recovery: new permit with client. Lead Two, 19 Jan 2027.</p></div><span class="st bad">✕ Off track</span></div><div class="row"><div><b>Demo C: material study</b><p>4 client inputs are late. The oldest is 9 days overdue.</p><p class="muted">Recovery: call with client. Lead Three, 17 Jan 2027.</p></div><span class="st bad">✕ Off track</span></div></div>
+<div class="card"><h2>All projects</h2><br><table class="stack"><thead><tr><th>Project</th><th>Lead</th><th>Stage</th><th>Health</th><th>Finish</th><th>Slip</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section id="project"><div class="head"><div><p class="muted">DEMOC. Client C. Lead Three. Checker Two.</p><h1>Demo C: material study</h1></div><span class="st bad">✕ Off track</span></div>
+<div class="card"><h2>Stages and gates</h2><ol class="gates"><li class="done"><b>✓ G0</b>Enquiry review</li><li class="done"><b>✓ G1</b>Kick-off and basis</li><li class="now" aria-current="step"><b>● G2 now</b>Analysis</li><li><b>G3</b>Independent check</li><li><b>G4</b>Issue</li><li><b>G5</b>Close-out</li></ol><h3>To pass G2</h3><div class="row"><div>Draft set complete (Rev A)</div><span class="muted">2 of 4 documents ready</span></div><div class="row"><div>Every value labelled [VS], [VC], [EA] or [IN]</div><span class="muted">6 values without a label</span></div></div>
+<div class="two"><div class="card"><h2>Health</h2><div class="row"><div><b>Schedule</b><p class="muted">Forecast is 2 days late, 4% of baseline</p></div><span class="st good">✓ On track</span></div><div class="row"><div><b>Hours</b><p class="muted">CPI 0.91: 61 hours earned, 67 used</p></div><span class="st watch">! Watch</span></div><div class="row"><div><b>Quality</b><p class="muted">No overdue comments</p></div><span class="st good">✓ On track</span></div><div class="row"><div><b>Risk</b><p class="muted">Last review was 41 days ago</p></div><span class="st unk">? Unknown</span></div><div class="row"><div><b>Client inputs</b><p class="muted">4 overdue</p></div><span class="st bad">✕ Off track</span></div></div>
+<div class="card"><h2>Next actions</h2><div class="row"><div><b>Call client about late data</b><p class="muted">Lead Three. 17 Jan 2027</p></div></div><div class="row"><div><b>Label the 6 open values</b><p class="muted">Engineer One. 15 Jan 2027</p></div></div><div class="row"><div><b>Review risks</b><p class="muted">Lead Three. Overdue</p></div></div></div></div></section>
+<section id="work"><div><h1>3 things to do today</h1><p class="muted">Engineer One. Friday 15 January 2027</p></div><div class="card"><h2>Today</h2><div id="tasks"></div></div><div class="card"><h2>Waiting for others</h2><div class="row"><div><b>Client temperature data, Demo C</b><p class="muted">Requested 2 Jan 2027. Needed 6 Jan 2027</p></div><span class="st bad">✕ 9 days late</span></div></div></section>
+<section id="doc"><div><h1>Create a technical note</h1><p class="muted">Demo C: material study. 1 field is missing.</p></div><div class="two"><div class="card"><h2>Details</h2><label for="a">Checker (missing)</label><select id="a" class="need"><option>Choose a person</option><option>Checker Two</option></select><span class="src">The checker cannot be the person who prepared the document.</span><label for="b">Title</label><input id="b" value="Corrosion control options"><label for="c">Prepared for</label><input id="c" value="Client C"><span class="src">From the project</span><label for="e">Reference</label><input id="e" value="RFQ-0003"><span class="src">From the project</span><br><br><button class="btn" type="button">Save as Rev. A</button></div>
+<div class="card"><h2>Preview</h2><br><div class="page" id="pg"></div></div></div></section></main>
+<script>
+const S={good:'✓ On track',watch:'! Watch',bad:'✕ Off track',unk:'? Unknown'};
+document.getElementById('rows').innerHTML=[['Demo B: jetty survey','Lead Two','G1 Ready to mobilise','bad','5 Mar 2027','21 days'],['Demo C: material study','Lead Three','G2 Analysis','bad','20 Feb 2027','2 days'],['Demo A: integrity study','Lead One','G4 Issue','good','15 Jan 2027','0 days'],['Demo D: coupon batch','Lead Four','G2 Production','watch','28 Jan 2027','3 days'],['Demo F: internal tool','Lead One','G0 Plan','unk','Not set','No baseline']].map(r=>`<tr><td data-l="Project"><a href="#project">${r[0]}</a></td><td data-l="Lead">${r[1]}</td><td data-l="Stage">${r[2]}</td><td data-l="Health"><span class="st ${r[3]}">${S[r[3]]}</span></td><td data-l="Finish">${r[4]}</td><td data-l="Slip">${r[5]}</td></tr>`).join('');
+document.getElementById('tasks').innerHTML=[['Label the 6 open values','Demo C. Due today. 3 h left'],['Reply to comment CRS-04','Demo A. Due today. 1 h left'],['Log hours for this week','Due today']].map(t=>`<div class="row"><div><b>${t[0]}</b><p class="muted">${t[1]}</p></div><button class="btn alt" type="button">Mark done</button></div>`).join('');
+document.getElementById('tasks').onclick=e=>{if(e.target.matches('button')){const d=e.target.textContent==='Mark done';e.target.textContent=d?'Undo':'Mark done';e.target.previousElementSibling.style.textDecoration=d?'line-through':''}};
+const e=s=>s.replace(/[&<]/g,c=>({'&':'&amp;','<':'&lt;'}[c]));
+function pg(){const v=i=>e(document.getElementById(i).value);document.getElementById('pg').innerHTML=document.querySelector('.logo svg').outerHTML+`<b style="font:700 15px var(--mth-font-heading)"> Mithril Technologies</b><hr><h3>${v('b')}</h3><table>${[['Document No.','MTH-DEMOC-CLIENTC-TN-001'],['Revision','A'],['Prepared for',v('c')],['Reference',v('e')],['Checked by',v('a')],['Status','Draft']].map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td></tr>`).join('')}</table><p>Approved for issue:<br>[Not signed: draft]</p>`}
+document.querySelectorAll('#doc input,#doc select').forEach(x=>x.oninput=pg);pg();
+function go(){const h=(location.hash||'#board').slice(1);document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===h));document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)}onhashchange=go;go();
+</script></body></html>

@@ -1,0 +1,58 @@
+{
+  "document_title": "Sample document title",
+  "document_subtitle": "Sample subtitle",
+  "document_no": "MTH-DEMO-SAMPLE-TN-001",
+  "revision": "A",
+  "issue_date": "15 January 2027",
+  "prepared_for": "Sample Client Co.",
+  "client_reference": "RFQ-0001",
+  "prepared_by": "Sample Engineer",
+  "checked_by": "Sample Checker",
+  "status": "Draft for internal review",
+  "answer": "Sample answer",
+  "purpose": "Sample purpose",
+  "background": "Sample background",
+  "options_text": "Sample options text",
+  "recommendation": "Sample recommendation",
+  "project_name": "Sample Project",
+  "findings": [
+    {
+      "no": "1",
+      "finding": "Sample finding 1",
+      "evidence": "Sample evidence 1",
+      "label": "Sample label 1"
+    },
+    {
+      "no": "2",
+      "finding": "Sample finding 2",
+      "evidence": "Sample evidence 2",
+      "label": "Sample label 2"
+    },
+    {
+      "no": "3",
+      "finding": "Sample finding 3",
+      "evidence": "Sample evidence 3",
+      "label": "Sample label 3"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": "1",
+      "date": "Sample date 1",
+      "description": "Sample description 1",
+      "approved_by": "Sample approved by 1"
+    },
+    {
+      "rev": "2",
+      "date": "Sample date 2",
+      "description": "Sample description 2",
+      "approved_by": "Sample approved by 2"
+    },
+    {
+      "rev": "3",
+      "date": "Sample date 3",
+      "description": "Sample description 3",
+      "approved_by": "Sample approved by 3"
+    }
+  ]
+}

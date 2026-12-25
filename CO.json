@@ -1,0 +1,93 @@
+{
+  "document_title": "Sample document title",
+  "document_subtitle": "Sample subtitle",
+  "document_no": "MTH-DEMO-SAMPLE-CO-001",
+  "revision": "A",
+  "issue_date": "15 January 2027",
+  "prepared_for": "Sample Client Co.",
+  "client_reference": "RFQ-0001",
+  "prepared_by": "Sample Engineer",
+  "checked_by": "Sample Checker",
+  "status": "Draft for internal review",
+  "recipient_name": "Sample recipient name",
+  "recipient_title": "Sample recipient title",
+  "recipient_salutation": "Sample recipient salutation",
+  "letter_body": "Sample letter body",
+  "scope_statement": "Sample scope statement",
+  "total_ex_vat": "Sample total ex vat",
+  "currency": "USD",
+  "pricing_notes": "Sample pricing notes",
+  "tolerance_text": "Sample tolerance text",
+  "assumptions_exclusions": "Sample assumptions exclusions",
+  "client_inputs": "Sample client inputs",
+  "validity": "Sample validity",
+  "payment_terms": "Sample payment terms",
+  "other_terms": "Sample other terms",
+  "project_name": "Sample Project",
+  "deliverables": [
+    {
+      "id": "Sample id 1",
+      "name": "Sample name 1",
+      "format": "Sample format 1",
+      "due": "Sample due 1"
+    },
+    {
+      "id": "Sample id 2",
+      "name": "Sample name 2",
+      "format": "Sample format 2",
+      "due": "Sample due 2"
+    },
+    {
+      "id": "Sample id 3",
+      "name": "Sample name 3",
+      "format": "Sample format 3",
+      "due": "Sample due 3"
+    }
+  ],
+  "price_lines": [
+    {
+      "item": "1",
+      "description": "Sample description 1",
+      "unit": "Sample unit 1",
+      "qty": "Sample qty 1",
+      "rate": "Sample rate 1",
+      "amount": "Sample amount 1"
+    },
+    {
+      "item": "2",
+      "description": "Sample description 2",
+      "unit": "Sample unit 2",
+      "qty": "Sample qty 2",
+      "rate": "Sample rate 2",
+      "amount": "Sample amount 2"
+    },
+    {
+      "item": "3",
+      "description": "Sample description 3",
+      "unit": "Sample unit 3",
+      "qty": "Sample qty 3",
+      "rate": "Sample rate 3",
+      "amount": "Sample amount 3"
+    }
+  ],
+  "milestones": [
+    {
+      "no": "1",
+      "name": "Sample name 1",
+      "share": "Sample share 1",
+      "date": "Sample date 1"
+    },
+    {
+      "no": "2",
+      "name": "Sample name 2",
+      "share": "Sample share 2",
+      "date": "Sample date 2"
+    },
+    {
+      "no": "3",
+      "name": "Sample name 3",
+      "share": "Sample share 3",
+      "date": "Sample date 3"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "basis": "MTH-QMS-STD-001 Rev 0, Annex A",
+  "items": [
+    {
+      "no": 1,
+      "text": "Prepared by, Checked by and Approved for issue by are all filled, with the CEO signature"
+    },
+    {
+      "no": 2,
+      "text": "Revision and date are the same on the cover, the headers, the workbooks and the deck; the date is the issue date"
+    },
+    {
+      "no": 3,
+      "text": "Answer-first summary gives option, Year-0 cost, life, condition, gate and fallback"
+    },
+    {
+      "no": 4,
+      "text": "Scope compliance matrix covers every RFQ clause"
+    },
+    {
+      "no": 5,
+      "text": "Every value is labelled [VS], [VC], [EA] or [IN]; every [EA] and [IN] is in the assumptions register"
+    },
+    {
+      "no": 6,
+      "text": "Every cited register ID exists, and every register item is cited"
+    },
+    {
+      "no": 7,
+      "text": "Economic model recalculates with zero errors; report check values match it"
+    },
+    {
+      "no": 8,
+      "text": "Same number, same value across report, register, model and deck"
+    },
+    {
+      "no": 9,
+      "text": "Figures match captions and model; zone colours are consistent"
+    },
+    {
+      "no": 10,
+      "text": "No stale text: old revisions, old dates, internal notes, reviewer remarks, blank fields"
+    },
+    {
+      "no": 11,
+      "text": "Contents page numbers match the PDF; summary tables are not split across pages"
+    },
+    {
+      "no": 12,
+      "text": "PDF fonts are Century Gothic and Arial (checked in the PDF properties)"
+    },
+    {
+      "no": 13,
+      "text": "Comments register closed, or open items listed with reasons"
+    },
+    {
+      "no": 14,
+      "text": "Transmittal drafted with the follow-on offer"
+    },
+    {
+      "no": 15,
+      "text": "Files named by document number and revision"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "note": "Proposed starting limits. Keep them as configuration, not code. Review after three projects.",
+  "overall": "The worst dimension sets the overall status. Any dimension with missing data is 'unknown', never 'good'. If none is bad or watch and one is unknown, overall is 'unknown'. No blended percentage score.",
+  "dimensions": [
+    {
+      "key": "schedule",
+      "measure": "Forecast finish minus baseline finish, as % of baseline duration",
+      "good": "<= 5",
+      "watch": "> 5 and <= 15",
+      "bad": "> 15",
+      "unknown": "No locked baseline"
+    },
+    {
+      "key": "hours",
+      "measure": "CPI = earned hours / used hours",
+      "good": ">= 0.95",
+      "watch": ">= 0.85 and < 0.95",
+      "bad": "< 0.85",
+      "unknown": "No hours budget, or no hours used"
+    },
+    {
+      "key": "quality",
+      "measure": "Open major review comments and overdue corrective actions",
+      "good": "none overdue",
+      "watch": "1 or 2 overdue",
+      "bad": "3 or more overdue, or a gate returned twice",
+      "unknown": "No checker named after G1"
+    },
+    {
+      "key": "risk",
+      "measure": "Highest open risk rating (likelihood x impact)",
+      "good": "<= 7",
+      "watch": "8 to 14",
+      "bad": ">= 15",
+      "unknown": "No risk review in the last 30 days"
+    },
+    {
+      "key": "client_inputs",
+      "measure": "Overdue client data requests",
+      "good": "0",
+      "watch": "1 to 3, or oldest <= 14 days late",
+      "bad": "4 or more, or oldest > 14 days late",
+      "unknown": "Not applicable to internal projects: leave out"
+    }
+  ]
+}

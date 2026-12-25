@@ -1,0 +1,123 @@
+{
+  "document_title": "Sample document title",
+  "document_subtitle": "Sample subtitle",
+  "document_no": "MTH-DEMO-SAMPLE-BRD-001",
+  "revision": "A",
+  "issue_date": "15 January 2027",
+  "prepared_for": "Sample Client Co.",
+  "client_reference": "RFQ-0001",
+  "prepared_by": "Sample Engineer",
+  "checked_by": "Sample Checker",
+  "status": "Draft for internal review",
+  "summary": "Sample data only.\nThis second line proves that line breaks work.",
+  "capacity_text": "Sample capacity text",
+  "currency": "USD",
+  "quality_text": "Sample quality text",
+  "project_name": "Sample Project",
+  "decisions": [
+    {
+      "no": "1",
+      "decision": "Sample decision 1",
+      "recommendation": "Sample recommendation 1",
+      "due": "Sample due 1"
+    },
+    {
+      "no": "2",
+      "decision": "Sample decision 2",
+      "recommendation": "Sample recommendation 2",
+      "due": "Sample due 2"
+    },
+    {
+      "no": "3",
+      "decision": "Sample decision 3",
+      "recommendation": "Sample recommendation 3",
+      "due": "Sample due 3"
+    }
+  ],
+  "projects": [
+    {
+      "code": "Sample code 1",
+      "name": "Sample name 1",
+      "lead": "Sample lead 1",
+      "stage": "Sample stage 1",
+      "health": "Sample health 1",
+      "finish": "Sample finish 1"
+    },
+    {
+      "code": "Sample code 2",
+      "name": "Sample name 2",
+      "lead": "Sample lead 2",
+      "stage": "Sample stage 2",
+      "health": "Sample health 2",
+      "finish": "Sample finish 2"
+    },
+    {
+      "code": "Sample code 3",
+      "name": "Sample name 3",
+      "lead": "Sample lead 3",
+      "stage": "Sample stage 3",
+      "health": "Sample health 3",
+      "finish": "Sample finish 3"
+    }
+  ],
+  "exceptions": [
+    {
+      "project": "Sample project 1",
+      "problem": "Sample problem 1",
+      "action": "Sample action 1",
+      "date": "Sample date 1"
+    },
+    {
+      "project": "Sample project 2",
+      "problem": "Sample problem 2",
+      "action": "Sample action 2",
+      "date": "Sample date 2"
+    },
+    {
+      "project": "Sample project 3",
+      "problem": "Sample problem 3",
+      "action": "Sample action 3",
+      "date": "Sample date 3"
+    }
+  ],
+  "risks": [
+    {
+      "id": "Sample id 1",
+      "risk": "Sample risk 1",
+      "rating": "Sample rating 1",
+      "response": "Sample response 1"
+    },
+    {
+      "id": "Sample id 2",
+      "risk": "Sample risk 2",
+      "rating": "Sample rating 2",
+      "response": "Sample response 2"
+    },
+    {
+      "id": "Sample id 3",
+      "risk": "Sample risk 3",
+      "rating": "Sample rating 3",
+      "response": "Sample response 3"
+    }
+  ],
+  "commercial": [
+    {
+      "project": "Sample project 1",
+      "value": "Sample value 1",
+      "invoiced": "Sample invoiced 1",
+      "received": "Sample received 1"
+    },
+    {
+      "project": "Sample project 2",
+      "value": "Sample value 2",
+      "invoiced": "Sample invoiced 2",
+      "received": "Sample received 2"
+    },
+    {
+      "project": "Sample project 3",
+      "value": "Sample value 3",
+      "invoiced": "Sample invoiced 3",
+      "received": "Sample received 3"
+    }
+  ]
+}

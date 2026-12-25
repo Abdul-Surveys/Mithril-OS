@@ -1,0 +1,97 @@
+{
+  "document_title": "Sample document title",
+  "document_subtitle": "Sample subtitle",
+  "document_no": "MTH-DEMO-SAMPLE-COR-001",
+  "revision": "A",
+  "issue_date": "15 January 2027",
+  "prepared_for": "Sample Client Co.",
+  "client_reference": "RFQ-0001",
+  "prepared_by": "Sample Engineer",
+  "checked_by": "Sample Checker",
+  "status": "Draft for internal review",
+  "summary": "Sample data only.\nThis second line proves that line breaks work.",
+  "client_feedback": "Sample client feedback",
+  "follow_on_text": "Sample follow on text",
+  "library_items": "Sample library items",
+  "project_name": "Sample Project",
+  "performance": [
+    {
+      "measure": "Sample measure 1",
+      "plan": "Sample plan 1",
+      "actual": "Sample actual 1",
+      "difference": "Sample difference 1"
+    },
+    {
+      "measure": "Sample measure 2",
+      "plan": "Sample plan 2",
+      "actual": "Sample actual 2",
+      "difference": "Sample difference 2"
+    },
+    {
+      "measure": "Sample measure 3",
+      "plan": "Sample plan 3",
+      "actual": "Sample actual 3",
+      "difference": "Sample difference 3"
+    }
+  ],
+  "lessons": [
+    {
+      "event": "Sample event 1",
+      "lesson": "Sample lesson 1",
+      "change": "Sample change 1"
+    },
+    {
+      "event": "Sample event 2",
+      "lesson": "Sample lesson 2",
+      "change": "Sample change 2"
+    },
+    {
+      "event": "Sample event 3",
+      "lesson": "Sample lesson 3",
+      "change": "Sample change 3"
+    }
+  ],
+  "corrective_actions": [
+    {
+      "id": "Sample id 1",
+      "finding": "Sample finding 1",
+      "action": "Sample action 1",
+      "owner": "Sample owner 1",
+      "due": "Sample due 1"
+    },
+    {
+      "id": "Sample id 2",
+      "finding": "Sample finding 2",
+      "action": "Sample action 2",
+      "owner": "Sample owner 2",
+      "due": "Sample due 2"
+    },
+    {
+      "id": "Sample id 3",
+      "finding": "Sample finding 3",
+      "action": "Sample action 3",
+      "owner": "Sample owner 3",
+      "due": "Sample due 3"
+    }
+  ],
+  "predictions": [
+    {
+      "prediction": "Sample prediction 1",
+      "value": "Sample value 1",
+      "uncertainty": "Sample uncertainty 1",
+      "date": "Sample date 1"
+    },
+    {
+      "prediction": "Sample prediction 2",
+      "value": "Sample value 2",
+      "uncertainty": "Sample uncertainty 2",
+      "date": "Sample date 2"
+    },
+    {
+      "prediction": "Sample prediction 3",
+      "value": "Sample value 3",
+      "uncertainty": "Sample uncertainty 3",
+      "date": "Sample date 3"
+    }
+  ]
+}

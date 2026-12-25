@@ -1,0 +1,12 @@
+{
+  "document_no": "MTH-DEMO-SAMPLE-LTR-001",
+  "issue_date": "15 January 2027",
+  "recipient_name": "Sample recipient name",
+  "recipient_title": "Sample recipient title",
+  "prepared_for": "Sample Client Co.",
+  "document_title": "Sample document title",
+  "recipient_salutation": "Sample recipient salutation",
+  "letter_body": "Sample letter body",
+  "revision": "A",
+  "project_name": "Sample Project"
+}

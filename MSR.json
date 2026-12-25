@@ -1,0 +1,172 @@
+{
+  "document_title": "Sample document title",
+  "document_subtitle": "Sample subtitle",
+  "document_no": "MTH-DEMO-SAMPLE-MSR-001",
+  "revision": "A",
+  "issue_date": "15 January 2027",
+  "prepared_for": "Sample Client Co.",
+  "client_reference": "RFQ-0001",
+  "prepared_by": "Sample Engineer",
+  "checked_by": "Sample Checker",
+  "status": "Draft for internal review",
+  "recommendation": "Sample recommendation",
+  "option_name": "Sample option name",
+  "year0_cost": "Sample year0 cost",
+  "life_achieved": "Sample life achieved",
+  "condition": "Sample condition",
+  "condition_gate": "Sample condition gate",
+  "fallback": "Sample fallback",
+  "scope_statement": "Sample scope statement",
+  "basis_text": "Sample basis text",
+  "damage_mechanisms_text": "Sample damage mechanisms text",
+  "selection_text": "Sample selection text",
+  "fabrication_text": "Sample fabrication text",
+  "process_control_text": "Sample process control text",
+  "economics_text": "Sample economics text",
+  "cost_basis": "Sample cost basis",
+  "follow_on_text": "Sample follow on text",
+  "project_name": "Sample Project",
+  "compliance": [
+    {
+      "clause": "Sample clause 1",
+      "requirement": "Sample requirement 1",
+      "status": "Sample status 1",
+      "section": "Sample section 1"
+    },
+    {
+      "clause": "Sample clause 2",
+      "requirement": "Sample requirement 2",
+      "status": "Sample status 2",
+      "section": "Sample section 2"
+    },
+    {
+      "clause": "Sample clause 3",
+      "requirement": "Sample requirement 3",
+      "status": "Sample status 3",
+      "section": "Sample section 3"
+    }
+  ],
+  "mechanisms": [
+    {
+      "mechanism": "Sample mechanism 1",
+      "location": "Sample location 1",
+      "rate": "Sample rate 1",
+      "source": "Sample source 1"
+    },
+    {
+      "mechanism": "Sample mechanism 2",
+      "location": "Sample location 2",
+      "rate": "Sample rate 2",
+      "source": "Sample source 2"
+    },
+    {
+      "mechanism": "Sample mechanism 3",
+      "location": "Sample location 3",
+      "rate": "Sample rate 3",
+      "source": "Sample source 3"
+    }
+  ],
+  "options": [
+    {
+      "name": "Sample name 1",
+      "cost": "Sample cost 1",
+      "life": "Sample life 1",
+      "reason": "Sample reason 1"
+    },
+    {
+      "name": "Sample name 2",
+      "cost": "Sample cost 2",
+      "life": "Sample life 2",
+      "reason": "Sample reason 2"
+    },
+    {
+      "name": "Sample name 3",
+      "cost": "Sample cost 3",
+      "life": "Sample life 3",
+      "reason": "Sample reason 3"
+    }
+  ],
+  "lcc": [
+    {
+      "name": "Sample name 1",
+      "y10": "Sample y10 1",
+      "y15": "Sample y15 1",
+      "y20": "Sample y20 1"
+    },
+    {
+      "name": "Sample name 2",
+      "y10": "Sample y10 2",
+      "y15": "Sample y15 2",
+      "y20": "Sample y20 2"
+    },
+    {
+      "name": "Sample name 3",
+      "y10": "Sample y10 3",
+      "y15": "Sample y15 3",
+      "y20": "Sample y20 3"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "Sample id 1",
+      "parameter": "Sample parameter 1",
+      "value": "Sample value 1",
+      "source_label": "Sample source label 1",
+      "owner": "Sample owner 1",
+      "effect": "Sample effect 1"
+    },
+    {
+      "id": "Sample id 2",
+      "parameter": "Sample parameter 2",
+      "value": "Sample value 2",
+      "source_label": "Sample source label 2",
+      "owner": "Sample owner 2",
+      "effect": "Sample effect 2"
+    },
+    {
+      "id": "Sample id 3",
+      "parameter": "Sample parameter 3",
+      "value": "Sample value 3",
+      "source_label": "Sample source label 3",
+      "owner": "Sample owner 3",
+      "effect": "Sample effect 3"
+    }
+  ],
+  "references": [
+    {
+      "id": "Sample id 1",
+      "document": "Sample document 1",
+      "locator": "Sample locator 1"
+    },
+    {
+      "id": "Sample id 2",
+      "document": "Sample document 2",
+      "locator": "Sample locator 2"
+    },
+    {
+      "id": "Sample id 3",
+      "document": "Sample document 3",
+      "locator": "Sample locator 3"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": "1",
+      "date": "Sample date 1",
+      "description": "Sample description 1",
+      "approved_by": "Sample approved by 1"
+    },
+    {
+      "rev": "2",
+      "date": "Sample date 2",
+      "description": "Sample description 2",
+      "approved_by": "Sample approved by 2"
+    },
+    {
+      "rev": "3",
+      "date": "Sample date 3",
+      "description": "Sample description 3",
+      "approved_by": "Sample approved by 3"
+    }
+  ]
+}

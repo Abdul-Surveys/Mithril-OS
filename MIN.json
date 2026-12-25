@@ -1,0 +1,83 @@
+{
+  "meeting_title": "Sample meeting title",
+  "meeting_date": "Sample meeting date",
+  "project_code": "DEMO",
+  "location": "Sample location",
+  "chair": "Sample chair",
+  "prepared_by": "Sample Engineer",
+  "next_meeting": "Sample next meeting",
+  "document_no": "MTH-DEMO-SAMPLE-MIN-001",
+  "revision": "A",
+  "project_name": "Sample Project",
+  "attendees": [
+    {
+      "name": "Sample name 1",
+      "role": "Sample role 1",
+      "attendance": "Sample attendance 1"
+    },
+    {
+      "name": "Sample name 2",
+      "role": "Sample role 2",
+      "attendance": "Sample attendance 2"
+    },
+    {
+      "name": "Sample name 3",
+      "role": "Sample role 3",
+      "attendance": "Sample attendance 3"
+    }
+  ],
+  "topics": [
+    {
+      "no": "1",
+      "topic": "Sample topic 1",
+      "summary": "Sample summary 1"
+    },
+    {
+      "no": "2",
+      "topic": "Sample topic 2",
+      "summary": "Sample summary 2"
+    },
+    {
+      "no": "3",
+      "topic": "Sample topic 3",
+      "summary": "Sample summary 3"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "Sample id 1",
+      "decision": "Sample decision 1",
+      "by": "Sample by 1"
+    },
+    {
+      "id": "Sample id 2",
+      "decision": "Sample decision 2",
+      "by": "Sample by 2"
+    },
+    {
+      "id": "Sample id 3",
+      "decision": "Sample decision 3",
+      "by": "Sample by 3"
+    }
+  ],
+  "actions": [
+    {
+      "id": "Sample id 1",
+      "action": "Sample action 1",
+      "owner": "Sample owner 1",
+      "due": "Sample due 1"
+    },
+    {
+      "id": "Sample id 2",
+      "action": "Sample action 2",
+      "owner": "Sample owner 2",
+      "due": "Sample due 2"
+    },
+    {
+      "id": "Sample id 3",
+      "action": "Sample action 3",
+      "owner": "Sample owner 3",
+      "due": "Sample due 3"
+    }
+  ]
+}
